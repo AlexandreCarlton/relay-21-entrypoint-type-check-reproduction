@@ -83,7 +83,3 @@ The `PreloadProps` comparison keeps `EntryPointProps` as an interface and change
 - `src/minimal-preload-props-interface-passes.ts` uses `PreloadProps` as an `interface` and also passes.
 
 That is why the candidate upstream patch only changes `InternalEntryPointRepresentation` and `EntryPointProps`, not `PreloadProps`. The helper script runs all minimal checks with the same TypeScript 6.0.3 compiler flags.
-
-## Candidate Upstream Patch
-
-`upstream-relay-21-entrypoint-types.patch` contains the minimal candidate patch against `ReactRelayTypes.d.ts`.
