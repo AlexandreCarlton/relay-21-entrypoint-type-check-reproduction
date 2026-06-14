@@ -1,0 +1,16 @@
+{
+	"private": true,
+	"name": "relay-21-bundled-types-repro",
+	"description": "Fails using react-relay 21 bundled TypeScript declarations",
+	"scripts": {
+		"typecheck": "npm run --silent typecheck:entrypoint && npm run --silent typecheck:conditional-root",
+		"typecheck:entrypoint": "npx -p typescript@6.0.3 tsc --noEmit --skipLibCheck --strict --target ES2022 --module NodeNext --moduleResolution NodeNext src/entrypoint.ts",
+		"typecheck:conditional-root": "npx -p typescript@6.0.3 tsc --noEmit --skipLibCheck --strict --target ES2022 --module NodeNext --moduleResolution NodeNext src/conditional-root.ts"
+	},
+	"dependencies": {
+		"@types/react": "18.3.24",
+		"react": "18.3.1",
+		"react-relay": "21.0.1",
+		"relay-runtime": "21.0.1"
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"private": true,
+	"name": "relay-20-definitelytyped-types-repro",
+	"description": "Passes using react-relay 20 with DefinitelyTyped declarations",
+	"scripts": {
+		"typecheck": "npm run --silent typecheck:entrypoint && npm run --silent typecheck:conditional-root",
+		"typecheck:entrypoint": "npx -p typescript@6.0.3 tsc --noEmit --skipLibCheck --strict --target ES2022 --module NodeNext --moduleResolution NodeNext src/entrypoint.ts",
+		"typecheck:conditional-root": "npx -p typescript@6.0.3 tsc --noEmit --skipLibCheck --strict --target ES2022 --module NodeNext --moduleResolution NodeNext src/conditional-root.ts"
+	},
+	"dependencies": {
+		"@types/react": "18.3.24",
+		"@types/react-relay": "18.2.1",
+		"@types/relay-runtime": "20.1.1",
+		"react": "18.3.1",
+		"react-relay": "20.1.1",
+		"relay-runtime": "20.1.1"
+	}
+}
